@@ -1,0 +1,24 @@
+name: IFRS 9 ECL Pipeline CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 1'
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: pytest -v
+      - run: python -m src.ecl_pipeline
+      - uses: actions/upload-artifact@v6
+        with:
+          name: ifrs9-ecl-powerbi-outputs
+          path: outputs/*.csv
