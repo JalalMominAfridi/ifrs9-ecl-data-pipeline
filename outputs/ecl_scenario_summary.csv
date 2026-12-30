@@ -1,0 +1,4 @@
+scenario_name,scenario_weight,total_ead_eur,scenario_ecl_eur
+upside,0.25,77076018.78,2113616.81
+base,0.5,77076018.78,2617482.11
+downside,0.25,77076018.78,3385720.37

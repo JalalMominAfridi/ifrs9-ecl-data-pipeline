@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "reporting_date": "2026-12-31",
+  "loans_per_segment": 200,
+  "sicr_pd_ratio_threshold": 2.0,
+  "sicr_dpd_threshold": 30,
+  "default_dpd_threshold": 90,
+  "macro_scenarios": {
+    "upside": {
+      "weight": 0.25,
+      "pd_multiplier": 0.85,
+      "lgd_multiplier": 0.95
+    },
+    "base": {
+      "weight": 0.5,
+      "pd_multiplier": 1.0,
+      "lgd_multiplier": 1.0
+    },
+    "downside": {
+      "weight": 0.25,
+      "pd_multiplier": 1.35,
+      "lgd_multiplier": 1.12
+    }
+  }
+}
